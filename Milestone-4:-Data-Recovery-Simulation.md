@@ -114,3 +114,16 @@ FROM [Person].[EmailAddress];
 <img width="1440" alt="Screenshot 2024-03-17 at 20 06 37" src="https://github.com/Jude-Everitt/Azure-Database-Migration/assets/147021206/6e41eb4b-1905-4ed4-9c79-903293314fdf">
 
 The data has been validated and restored correctly!
+
+Once the data has been validated within the restored database, the original database can then be dropped.
+
+This is done by deleting the old database within the Azure Portal, Navigate to the desired database and click delete, and confirm decision.
+
+Open SSMS, and connect to the Azure SQL Server using SQL Authentication.
+
+In the Object Explorer, expand the databases section.
+
+Right click onto the Restored AdventureWorks database, then select Rename.
+
+Rename the database accordingly.
+
