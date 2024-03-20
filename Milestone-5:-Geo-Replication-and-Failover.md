@@ -71,19 +71,3 @@ Select Failover again to fail the servers back to their original roles.
 
 Geo Replication keeps the Azure SQL Database from having a higher levels of availability especially during Planned Maintenance periods.
 
-Pages 7
-Find a page…
-[Home](https://github.com/WayneRose-95/Azure-Database-Migration/wiki)
-[Milestone 1: Setting Up The Production Environment](https://github.com/WayneRose-95/Azure-Database-Migration/wiki/Milestone-1:-Setting-Up-The-Production-Environment)
-[Milestone 2: Migrate to Azure SQL Database](https://github.com/WayneRose-95/Azure-Database-Migration/wiki/Milestone-2:-Migrate-to-Azure-SQL-Database)
-[Milestone 3: Data Back Up and Restore](https://github.com/WayneRose-95/Azure-Database-Migration/wiki/Milestone-3:-Data-Back-Up-and-Restore)
-[Milestone 4: Disaster Recovery Simulation](https://github.com/WayneRose-95/Azure-Database-Migration/wiki/Milestone-4:-Disaster-Recovery-Simulation)
-[Milestone 5: Geo Replication and Failover](https://github.com/WayneRose-95/Azure-Database-Migration/wiki/Milestone-5:-Geo-Replication-and-Failover)
-[Objectives](https://github.com/WayneRose-95/Azure-Database-Migration/wiki/Milestone-5:-Geo-Replication-and-Failover#objectives)
-[Task 1: Set Up Geo-Replication for Azure SQL Database](https://github.com/WayneRose-95/Azure-Database-Migration/wiki/Milestone-5:-Geo-Replication-and-Failover#task-1-set-up-geo-replication-for-azure-sql-database)
-[Task 2: Test Failover and Failback](https://github.com/WayneRose-95/Azure-Database-Migration/wiki/Milestone-5:-Geo-Replication-and-Failover#task-2-test-failover-and-failback)
-[Milestone 6: Microsoft Entra ID Integration](https://github.com/WayneRose-95/Azure-Database-Migration/wiki/Milestone-6:-Microsoft-Entra-ID-Integration)
-Clone this wiki locally
-https://github.com/WayneRose-95/Azure-Database-Migration.wiki.git
-Footer
-
