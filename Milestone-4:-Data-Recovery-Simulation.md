@@ -17,22 +17,28 @@ Open the production virtual machine. Connect to the SQL Database on Azure Data S
 
 -- Counting the number of rows. The table should have 19,972 rows before deletion. 
 
+...
 SELECT COUNT(*) 
 FROM [Person].[EmailAddress];
+...
 
 <img width="1440" alt="Screenshot 2024-03-17 at 17 41 09" src="https://github.com/Jude-Everitt/Azure-Database-Migration/assets/147021206/0330879b-822b-4c8b-be07-ce4aed19715d">
 
 -- Applying deletion of data from table
 
+...
 DELETE TOP (1000) 
 FROM [Person].[EmailAddress];
+...
 
 <img width="1440" alt="Screenshot 2024-03-17 at 17 44 33" src="https://github.com/Jude-Everitt/Azure-Database-Migration/assets/147021206/3c6161dc-23b4-45bd-bf85-58b8da5c0342">
 
 -- Table should have 18,972 rows 
 
+...
 SELECT COUNT(*) 
 FROM [Person].[EmailAddress];
+...
 
 <img width="1440" alt="Screenshot 2024-03-17 at 17 45 27" src="https://github.com/Jude-Everitt/Azure-Database-Migration/assets/147021206/b38189ee-bd27-471a-b2b7-94b334a4fad2">
 
@@ -40,22 +46,28 @@ FROM [Person].[EmailAddress];
 
 -- Before Data Corruption
  
+...
 SELECT TOP(100) EmailAddress 
 FROM [Person].[EmailAddress];
+...
 
 <img width="1440" alt="Screenshot 2024-03-17 at 17 49 46" src="https://github.com/Jude-Everitt/Azure-Database-Migration/assets/147021206/f82cd53a-2d52-4b9c-aecd-b3cd92ce2acd">
 
 -- Applying Data Corruption 
 
+...
 UPDATE TOP(100) [Person].[EmailAddress]
 SET EmailAddress = NULL; 
+...
 
 <img width="1440" alt="Screenshot 2024-03-17 at 17 50 28" src="https://github.com/Jude-Everitt/Azure-Database-Migration/assets/147021206/d2665cc3-10b7-4557-a972-91a23f6c8a15">
 
 -- After Data Corruption 
 
+...
 SELECT TOP(100) EmailAddress 
 FROM [Person].[EmailAddress];
+...
 
 <img width="1440" alt="Screenshot 2024-03-17 at 17 51 05" src="https://github.com/Jude-Everitt/Azure-Database-Migration/assets/147021206/79da6e28-c5f6-4709-ae61-4c3bdd916f31">
 
@@ -99,8 +111,10 @@ Data Deletion.
 
 -- Counting the number of rows. The table should have 19,972 rows just as it was before deletion. 
 
+...
 SELECT COUNT(*) 
 FROM [Person].[EmailAddress];
+...
 
 <img width="1440" alt="Screenshot 2024-03-17 at 20 03 57" src="https://github.com/Jude-Everitt/Azure-Database-Migration/assets/147021206/5a5e15a8-98a1-4975-864f-ce4938f7b166">
 
@@ -108,8 +122,10 @@ FROM [Person].[EmailAddress];
 
 -- Table should be full of values just as it was before Data Corruption 
 
+...
 SELECT TOP(100) EmailAddress 
 FROM [Person].[EmailAddress];
+...
 
 <img width="1440" alt="Screenshot 2024-03-17 at 20 06 37" src="https://github.com/Jude-Everitt/Azure-Database-Migration/assets/147021206/6e41eb4b-1905-4ed4-9c79-903293314fdf">
 
