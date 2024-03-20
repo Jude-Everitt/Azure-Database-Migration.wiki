@@ -19,8 +19,10 @@ Open the production virtual machine. Connect to the SQL Database on Azure Data S
 
 
 '''
+
 SELECT COUNT(*) 
 FROM [Person].[EmailAddress];
+
 '''
 
 
