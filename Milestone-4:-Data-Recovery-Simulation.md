@@ -17,12 +17,12 @@ Open the production virtual machine. Connect to the SQL Database on Azure Data S
 
 -- Counting the number of rows. The table should have 19,972 rows before deletion. 
 
-...
 
-SELECT COUNT(*) 
-FROM [Person].[EmailAddress];
 
-...
+...SELECT COUNT(*) 
+FROM [Person].[EmailAddress];...
+
+
 
 <img width="1440" alt="Screenshot 2024-03-17 at 17 41 09" src="https://github.com/Jude-Everitt/Azure-Database-Migration/assets/147021206/0330879b-822b-4c8b-be07-ce4aed19715d">
 
